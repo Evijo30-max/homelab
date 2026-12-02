@@ -1,0 +1,16 @@
+# Modèle d'inventaire — À REMPLIR.
+#
+# Ce fichier est un exemple vide : il ne décrit aucune machine réelle.
+# Ne jamais y mettre d'adresse publique, d'identifiant ou de clé.
+
+hosts: []
+  # - name: ""            # nom logique de la machine
+  #   role: ""            # rôle principal (virtualisation, stockage, réseau...)
+  #   services: []        # services hébergés
+  #   backup: ""          # où et comment cette machine est sauvegardée
+  #   notes: ""
+
+network:
+  segmentation: ""        # comment le réseau est découpé
+  dns: ""                 # qui fait le DNS
+  dhcp: ""                # qui distribue les adresses
